@@ -1,0 +1,15 @@
+[project]
+name = "otterai-api"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "python-dotenv>=1.2.4",
+    "requests>=2.34.2",
+    "certifi>=2026.10.19",
+    "requests_toolbelt",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "pytest-cov", "black"]
